@@ -1,0 +1,447 @@
+{
+  "weather_forecasts": [
+    {
+      "_id": "sfo_2025_08_18",
+      "airport_code": "SFO",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 58,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 6,
+          "wind_direction": "west",
+          "humidity": 72
+        },
+        "morning": {
+          "temperature_f": 65,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "west",
+          "humidity": 68
+        },
+        "afternoon": {
+          "temperature_f": 72,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none", 
+          "visibility_miles": 10,
+          "wind_speed_mph": 12,
+          "wind_direction": "west",
+          "humidity": 62
+        },
+        "evening": {
+          "temperature_f": 68,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "northwest",
+          "humidity": 65
+        }
+      }
+    },
+    {
+      "_id": "ord_2025_08_18",
+      "airport_code": "ORD",
+      "date": "2025-08-18", 
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 71,
+          "weather_description": "scattered_thunderstorms",
+          "precipitation": "light_rain",
+          "visibility_miles": 6,
+          "wind_speed_mph": 18,
+          "wind_direction": "southwest",
+          "humidity": 82
+        },
+        "morning": {
+          "temperature_f": 75,
+          "weather_description": "thunderstorms",
+          "precipitation": "heavy_rain",
+          "visibility_miles": 3,
+          "wind_speed_mph": 25,
+          "wind_direction": "west",
+          "humidity": 88
+        },
+        "afternoon": {
+          "temperature_f": 78,
+          "weather_description": "scattered_thunderstorms",
+          "precipitation": "moderate_rain",
+          "visibility_miles": 5,
+          "wind_speed_mph": 20,
+          "wind_direction": "northwest",
+          "humidity": 79
+        },
+        "evening": {
+          "temperature_f": 74,
+          "weather_description": "partly_cloudy",
+          "precipitation": "light_rain",
+          "visibility_miles": 8,
+          "wind_speed_mph": 15,
+          "wind_direction": "northwest",
+          "humidity": 72
+        }
+      }
+    },
+    {
+      "_id": "jfk_2025_08_18",
+      "airport_code": "JFK",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 69,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 8,
+          "wind_speed_mph": 10,
+          "wind_direction": "east",
+          "humidity": 75
+        },
+        "morning": {
+          "temperature_f": 73,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 9,
+          "wind_speed_mph": 12,
+          "wind_direction": "southeast",
+          "humidity": 70
+        },
+        "afternoon": {
+          "temperature_f": 78,
+          "weather_description": "light_rain",
+          "precipitation": "light_rain",
+          "visibility_miles": 6,
+          "wind_speed_mph": 15,
+          "wind_direction": "south",
+          "humidity": 80
+        },
+        "evening": {
+          "temperature_f": 75,
+          "weather_description": "clearing",
+          "precipitation": "none",
+          "visibility_miles": 9,
+          "wind_speed_mph": 12,
+          "wind_direction": "southwest",
+          "humidity": 73
+        }
+      }
+    },
+    {
+      "_id": "ewr_2025_08_18",
+      "airport_code": "EWR",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 68,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "northeast",
+          "humidity": 72
+        },
+        "morning": {
+          "temperature_f": 72,
+          "weather_description": "partly_cloudy", 
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 10,
+          "wind_direction": "east",
+          "humidity": 68
+        },
+        "afternoon": {
+          "temperature_f": 77,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 9,
+          "wind_speed_mph": 13,
+          "wind_direction": "southeast",
+          "humidity": 70
+        },
+        "evening": {
+          "temperature_f": 74,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 11,
+          "wind_direction": "south",
+          "humidity": 65
+        }
+      }
+    },
+    {
+      "_id": "dfw_2025_08_18",
+      "airport_code": "DFW",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 79,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 5,
+          "wind_direction": "south",
+          "humidity": 68
+        },
+        "morning": {
+          "temperature_f": 86,
+          "weather_description": "sunny",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 7,
+          "wind_direction": "south",
+          "humidity": 62
+        },
+        "afternoon": {
+          "temperature_f": 95,
+          "weather_description": "sunny",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 10,
+          "wind_direction": "southwest",
+          "humidity": 55
+        },
+        "evening": {
+          "temperature_f": 91,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "southwest",
+          "humidity": 58
+        }
+      }
+    },
+    {
+      "_id": "den_2025_08_18",
+      "airport_code": "DEN", 
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 62,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 4,
+          "wind_direction": "west",
+          "humidity": 45
+        },
+        "morning": {
+          "temperature_f": 72,
+          "weather_description": "sunny",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 6,
+          "wind_direction": "west",
+          "humidity": 38
+        },
+        "afternoon": {
+          "temperature_f": 84,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 12,
+          "wind_direction": "southwest",
+          "humidity": 35
+        },
+        "evening": {
+          "temperature_f": 78,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "west",
+          "humidity": 40
+        }
+      }
+    },
+    {
+      "_id": "atl_2025_08_18",
+      "airport_code": "ATL",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 74,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 9,
+          "wind_speed_mph": 6,
+          "wind_direction": "southwest",
+          "humidity": 78
+        },
+        "morning": {
+          "temperature_f": 81,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "south",
+          "humidity": 72
+        },
+        "afternoon": {
+          "temperature_f": 89,
+          "weather_description": "scattered_showers",
+          "precipitation": "light_rain",
+          "visibility_miles": 7,
+          "wind_speed_mph": 12,
+          "wind_direction": "southwest",
+          "humidity": 82
+        },
+        "evening": {
+          "temperature_f": 85,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 9,
+          "wind_speed_mph": 10,
+          "wind_direction": "west",
+          "humidity": 75
+        }
+      }
+    },
+    {
+      "_id": "phl_2025_08_18",
+      "airport_code": "PHL",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 71,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 7,
+          "wind_direction": "northeast",
+          "humidity": 73
+        },
+        "morning": {
+          "temperature_f": 76,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 9,
+          "wind_direction": "east",
+          "humidity": 68
+        },
+        "afternoon": {
+          "temperature_f": 82,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 9,
+          "wind_speed_mph": 11,
+          "wind_direction": "southeast",
+          "humidity": 65
+        },
+        "evening": {
+          "temperature_f": 78,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "south",
+          "humidity": 70
+        }
+      }
+    },
+    {
+      "_id": "oak_2025_08_18",
+      "airport_code": "OAK",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 59,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 5,
+          "wind_direction": "west",
+          "humidity": 74
+        },
+        "morning": {
+          "temperature_f": 66,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 7,
+          "wind_direction": "west",
+          "humidity": 70
+        },
+        "afternoon": {
+          "temperature_f": 74,
+          "weather_description": "partly_cloudy",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 11,
+          "wind_direction": "west",
+          "humidity": 64
+        },
+        "evening": {
+          "temperature_f": 70,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 9,
+          "wind_direction": "northwest",
+          "humidity": 67
+        }
+      }
+    },
+    {
+      "_id": "sjc_2025_08_18",
+      "airport_code": "SJC",
+      "date": "2025-08-18",
+      "conditions": {
+        "early_morning": {
+          "temperature_f": 61,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 4,
+          "wind_direction": "west",
+          "humidity": 71
+        },
+        "morning": {
+          "temperature_f": 69,
+          "weather_description": "sunny",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 6,
+          "wind_direction": "west",
+          "humidity": 65
+        },
+        "afternoon": {
+          "temperature_f": 78,
+          "weather_description": "sunny",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 10,
+          "wind_direction": "west",
+          "humidity": 58
+        },
+        "evening": {
+          "temperature_f": 74,
+          "weather_description": "clear",
+          "precipitation": "none",
+          "visibility_miles": 10,
+          "wind_speed_mph": 8,
+          "wind_direction": "northwest",
+          "humidity": 62
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "forecast_date": "2025-08-17",
+    "valid_date": "2025-08-18",
+    "data_source": "National Weather Service",
+    "units": "fahrenheit_mph_miles",
+    "update_frequency": "every_6_hours",
+    "description": "Weather conditions for airline business emergency scenario - Chicago shows thunderstorms creating connection risk",
+    "scenario_notes": {
+      "chicago_risk": "ORD shows thunderstorms and low visibility 11:30-15:30, creating risk for tight connections",
+      "clear_alternatives": "DFW, ATL, DEN show clear conditions for reliable connections",
+      "bay_area_conditions": "SFO, OAK, SJC all clear for departures"
+    }
+  }
+}
